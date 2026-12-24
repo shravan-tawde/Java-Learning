@@ -2,12 +2,12 @@ package day6;
 
 public class Constructor2 {
 	
-	int empage;
-	String empname;
+	int age;
+	String name;
 	
 	Constructor2(int age, String name){
-		empage=age;
-		empname=name;
+		this.age=age;
+		this.name=name;
 		System.out.println("Employe age is: " +age+ "and name is: "+name);
 	}
 
@@ -17,7 +17,9 @@ public class Constructor2 {
 		Constructor2 emp3=new Constructor2(32,"vivek");
 		Constructor2 emp4=new Constructor2(24,"ajay");
 		
-		System.out.println("user age is : "+emp1.empage+"userf name is : "+emp1.empname);
+		System.out.println("user age is : "+emp1.age+"userf name is : "+emp1.name);
+		System.out.println(emp2.name+emp1.age);
+		
 		
 	}
 
